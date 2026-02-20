@@ -1,0 +1,257 @@
+@import url(https://fonts.googleapis.com/css2?family=Work+Sans:wght@100;200;300;400;500;600;800;900&display=swap);
+
+:root {
+  --binafsha: #a259ff;
+  --jigarrang: #2b2b2b;
+  --kulrang: #cccccc;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--jigarrang);
+}
+
+.container {
+  max-width: 1480px;
+  margin: 0 auto;
+}
+
+header {
+  font-family: "Work Sans";
+  padding: 40px 80px;
+  color: aliceblue;
+}
+
+.head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav ul {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+  list-style: none;
+}
+
+nav a {
+  font-size: 1.2rem;
+  text-decoration: none;
+  color: #fff;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+nav li > a:hover {
+  color: var(--binafsha);
+}
+
+nav a::before {
+  position: absolute;
+  content: "";
+  left: 0;
+  bottom: -10px;
+  width: 0;
+  height: 2px;
+  background: var(--binafsha);
+  transition: all 0.3s ease;
+}
+
+nav a:hover::before {
+  width: 100%;
+}
+
+.btn {
+  padding: 15px 30px;
+  border: none;
+  border-radius: 12px;
+  background: var(--binafsha);
+}
+
+#first {
+  font-family: "Work Sans";
+}
+
+.registratsiya {
+  display: flex;
+  gap: 100px;
+}
+
+.registratsiya img {
+  width: 55%;
+}
+
+.reg {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: aliceblue;
+}
+
+.reg h1 {
+  font-weight: 500;
+  font-size: 3.4rem;
+  margin-bottom: 30px;
+}
+
+.reg p {
+  width: 80%;
+  font-size: 1.5rem;
+  line-height: 1.5;
+  margin-bottom: 60px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+form input {
+  font-weight: 600;
+  font-size: 1.1rem;
+  width: 60%;
+  padding: 14px 0 14px 30px;
+  border: none;
+  border-radius: 24px;
+  outline: none;
+  color: var(--binafsha);
+}
+
+form button {
+  width: 60%;
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin-top: 20px;
+  padding: 14px 30px;
+  border: none;
+  border-radius: 24px;
+  background: var(--binafsha);
+  color: aliceblue;
+  cursor: pointer;
+}
+
+form input::placeholder {
+  color: #000;
+}
+
+footer {
+  padding: 80px 120px;
+}
+
+.all-footer {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  margin-bottom: 30px;
+  margin: 0 auto;
+  color: var(--kulrang);
+  font-family: "Work Sans";
+  padding-bottom: 80px;
+}
+
+.icons {
+  display: flex;
+  gap: 10px;
+}
+
+.icons a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  color: aliceblue;
+  background: #00000039;
+  backdrop-filter: blur(10px);
+  border: none;
+  border-radius: 50%;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.icons a:hover {
+  transform: translateY(-3px);
+  background: var(--binafsha);
+}
+
+.footer-box h1 {
+  width: fit-content;
+  font-weight: 500;
+  color: aliceblue;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.footer-box h1::after {
+  position: absolute;
+  content: "";
+  left: 0;
+  bottom: -6px;
+  width: 100%;
+  height: 4px;
+  background: var(--binafsha);
+}
+
+.footer-box p {
+  width: 80%;
+  margin-bottom: 20px;
+}
+
+.social {
+  width: 80%;
+}
+
+.footer-box ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.footer-box ul a {
+  text-decoration: none;
+  color: var(--kulrang);
+  transition: all 0.2s ease;
+}
+
+.footer-box ul a:hover {
+  color: var(--binafsha);
+  padding-left: 5px;
+}
+
+.imp {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.imp input {
+  padding: 25px 25px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+}
+
+.imp button {
+  font-weight: 600;
+  font-size: 1rem;
+  border: none;
+  background: var(--binafsha);
+  padding: 0 30px;
+  color: aliceblue;
+  cursor: pointer;
+}
+
+.footer-bottom {
+  padding-top: 30px;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  color: var(--kulrang);
+}
